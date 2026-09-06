@@ -83,7 +83,8 @@ export default function Footer() {
               <div className="flex gap-3 items-center">
                 <LuPhone className="text-[#17757E]" />
                 <div>
-                  <p>+234-704-700-2406</p>
+                  <p>+234-706-869-2584</p>
+                  <p>+234-901-562-3620</p>
                   <p>+1-416-800-0451</p>
                 </div>
               </div>
