@@ -38,7 +38,7 @@ export const approve = async (details: {
 export const discount = async (details: {
   id: string;
   discount: number;
-  discountExpires: string
+  discountExpires: string;
 }) => {
   const res = await api.patch(`/application/discount/${details.id}`, {
     ...details,
@@ -46,10 +46,8 @@ export const discount = async (details: {
   return res.data;
 };
 
-export const review = async (details: { id: string; reason: string }) => {
-  const res = await api.post(`/application/review/${details.id}`, {
-    reason: details.reason,
-  });
+export const review = async (details: { id: string; data: FormData }) => {
+  const res = await api.post(`/application/review/${details.id}`, details.data);
   return res.data;
 };
 

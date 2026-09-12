@@ -38,6 +38,7 @@ interface IApplicationForm {
 interface Review {
   message: string;
   createdAt: string;
+  attachments: string [];
   _id: string;
 }
 

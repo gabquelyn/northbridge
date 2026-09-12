@@ -1,17 +1,13 @@
 import moment from "moment";
+import Link from "next/link";
+import { LuLink } from "react-icons/lu";
 
-export default function MessageFeed({
-  messages,
-}: {
-  messages: Review[];
-}) {
+export default function MessageFeed({ messages }: { messages: Review[] }) {
   return (
     <div className="h-64 overflow-y-auto rounded-xl border border-gray-200 bg-white p-4">
       <div className="space-y-6">
         {messages.length === 0 ? (
-          <p className="text-center text-sm text-gray-500">
-            No messages yet.
-          </p>
+          <p className="text-center text-sm text-gray-500">No messages yet.</p>
         ) : (
           messages.map((item) => (
             <div
@@ -31,6 +27,18 @@ export default function MessageFeed({
                 <p className="whitespace-pre-wrap text-sm leading-7 text-gray-800">
                   {item.message}
                 </p>
+              </div>
+              <div className="flex gap-1 items-center">
+                {item.attachments?.map((a, i) => (
+                  <Link href={a}>
+                    <p className="text-primary text-sm p-2 flex items-center gap-1">
+                      Attachment {i + 1}
+                      <span>
+                        <LuLink />
+                      </span>
+                    </p>
+                  </Link>
+                ))}
               </div>
             </div>
           ))
