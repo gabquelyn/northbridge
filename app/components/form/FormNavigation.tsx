@@ -17,13 +17,13 @@ function FormNavigation({
     <div>
       <div className="mt-8 flex justify-between">
         <button className="action" onClick={back}>
-          <p className="flex gap-2 items-center px-5">
+          <p className="flex gap-2 items-center px-2 md:px-5">
             <span>Prev</span>
             <MdOutlineArrowBack />
           </p>
         </button>
         <button
-          className="action px-5"
+          className="action px-2 md:px-5"
           onClick={next}
           disabled={disabled}
         >
