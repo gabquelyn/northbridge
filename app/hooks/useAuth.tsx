@@ -12,11 +12,31 @@ import {
 } from "../lib/auth";
 import { setAccessToken } from "../lib/token";
 
+// app/hooks/useAuth.ts
+const REFRESH_MARGIN_MS = 60_000; // refresh 1 min before expiry
+
+function msUntilRefresh(accessToken?: string): number | false {
+  if (!accessToken) return false;
+  try {
+    const payload = JSON.parse(
+      atob(accessToken.split(".")[1].replace(/-/g, "+").replace(/_/g, "/")),
+    );
+    const ms = payload.exp * 1000 - Date.now() - REFRESH_MARGIN_MS;
+    return Math.max(ms, 5_000); // never hammer the endpoint
+  } catch {
+    return 1000 * 60 * 10; // not a JWT / no exp → fall back to 10 min
+  }
+}
+
 export const useRefresh = () => {
   return useQuery({
     queryKey: ["user"],
     queryFn: refresh,
     retry: false,
+    refetchInterval: (query) => msUntilRefresh(query.state.data?.accessToken),
+    refetchIntervalInBackground: true,
+    refetchOnWindowFocus: true, // laptop sleep / idle tab: recheck on return
+    refetchOnReconnect: true,
   });
 };
 

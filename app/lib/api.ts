@@ -31,21 +31,27 @@ api.interceptors.request.use((config) => {
   return config;
 });
 
+const isRefreshUrl = (url?: string) => url?.includes("/auth/refresh");
+
 api.interceptors.response.use(
   (response) => response,
   async (error) => {
     const originalRequest = error.config;
 
+    // Never try to refresh a failed refresh. That means the session is over.
+    if (isRefreshUrl(originalRequest?.url)) {
+      return Promise.reject(error);
+    }
+
     if (error.response?.status === 401 && !originalRequest._retry) {
+      originalRequest._retry = true; // set for queued requests too
+
       if (isRefreshing) {
         return new Promise((resolve, reject) => {
           failedQueue.push({ resolve, reject });
-        })
-          .then(() => api(originalRequest))
-          .catch((err) => Promise.reject(err));
+        }).then(() => api(originalRequest));
       }
 
-      originalRequest._retry = true;
       isRefreshing = true;
 
       try {
@@ -56,6 +62,8 @@ api.interceptors.response.use(
         return api(originalRequest);
       } catch (err) {
         processQueue(err, null);
+        setAccessToken(null as any); // or "" / your clear function
+        window.dispatchEvent(new Event("session-expired")); // tell the layout
         return Promise.reject(err);
       } finally {
         isRefreshing = false;

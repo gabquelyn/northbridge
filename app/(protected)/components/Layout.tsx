@@ -3,7 +3,6 @@
 import React, { useEffect, useState, useContext } from "react";
 import { useRefresh, useLogout } from "@/app/hooks/useAuth";
 import { setAccessToken } from "@/app/lib/token";
-import { GrNotification } from "react-icons/gr";
 import { RiLogoutCircleRLine } from "react-icons/ri";
 import { MdOutlineShoppingCart, MdMenu, MdClose } from "react-icons/md";
 import Image from "next/image";
@@ -19,30 +18,46 @@ import { useProfile } from "@/app/hooks/useProfile";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   const ctx = useContext(cartContext);
-  const { data, isSuccess, isError, error } = useRefresh();
-  const { data: profile, isSuccess: loadedProfile } = useProfile();
+  const { data, isSuccess, isError } = useRefresh();
+  const { data: profile } = useProfile();
   const { mutate, isSuccess: loggedOut } = useLogout();
   const pathname = usePathname();
   const router = useRouter();
 
   const [open, setOpen] = useState(false);
   const [cartOpen, setCartOpen] = useState(false);
+  const [sessionExpired, setSessionExpired] = useState(false);
 
+  // Expired if the background refresh failed OR any API call's refresh failed
+  const expired = isError || sessionExpired;
+
+  // 1. Listen for the interceptor's "session-expired" event
   useEffect(() => {
-    if (loggedOut) {
-      console.log(error);
-      router.replace("/login");
-    }
-    if (isSuccess) {
-      setAccessToken(data.accessToken);
-    }
+    const onExpired = () => setSessionExpired(true);
+    window.addEventListener("session-expired", onExpired);
+    return () => window.removeEventListener("session-expired", onExpired);
+  }, []);
 
-    const redirectTimeout = setTimeout(() => {
-      if (isError) router.replace(`/login?from=${window.location.href}`);
+  // 2. Store every new token, not just the first one.
+  //    `data` changes on each refetch; `isSuccess` stays true after the first.
+  useEffect(() => {
+    if (isSuccess && data?.accessToken) setAccessToken(data.accessToken);
+  }, [isSuccess, data]);
+
+  // 3. Manual logout
+  useEffect(() => {
+    if (loggedOut) router.replace("/login");
+  }, [loggedOut, router]);
+
+  // 4. Expired session → show modal, then redirect after 2s
+  useEffect(() => {
+    if (!expired) return;
+    const t = setTimeout(() => {
+      router.replace(`/login?from=${encodeURIComponent(window.location.href)}`);
     }, 2000);
+    return () => clearTimeout(t);
+  }, [expired, router]);
 
-    return () => clearTimeout(redirectTimeout);
-  }, [loggedOut, isSuccess, isError]);
   const role = profile?.data?.role;
   const links =
     role == "admin" || role == "moderator"
@@ -84,7 +99,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           },
         ];
 
-  if (isError)
+  if (expired)
     return (
       <Modal>
         <AnimatedCancel message="Session expired. Redirecting to login" />
