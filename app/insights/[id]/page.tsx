@@ -10,16 +10,38 @@ interface BlogPageProps {
   }>;
 }
 
+// Allow ids that weren't generated at build time to be rendered on first request
+export const dynamicParams = true;
+// Re-generate cached pages at most once an hour (ISR). Adjust or remove as needed.
+export const revalidate = 3600;
+
+async function safeGetBlog(id: string): Promise<Blog | null> {
+  try {
+    const res = await get_blog(id);
+    return res?.blog ?? null;
+  } catch (err) {
+    console.warn(`safeGetBlog: failed to fetch blog ${id}`, err);
+    return null;
+  }
+}
+
 export async function generateStaticParams() {
-  const { blogs } = await get_all_blogs();
-  return blogs.map((blog: Blog) => ({ id: blog._id }));
+  try {
+    const { blogs } = await get_all_blogs();
+    return (blogs ?? []).map((blog: Blog) => ({ id: String(blog._id) }));
+  } catch (err) {
+    // API unreachable at build time (e.g. ECONNREFUSED) — skip prerendering,
+    // pages will be rendered on demand instead of failing the build.
+    console.warn("generateStaticParams: could not fetch blogs, skipping prerender", err);
+    return [];
+  }
 }
 
 export async function generateMetadata({
   params,
 }: BlogPageProps): Promise<Metadata> {
   const { id } = await params;
-  const { blog } = await get_blog(id);
+  const blog = await safeGetBlog(id);
   if (!blog) return {};
 
   const ogImage = blog.images?.[0]?.url;
@@ -44,7 +66,7 @@ export async function generateMetadata({
 
 export default async function BlogPage({ params }: BlogPageProps) {
   const { id } = await params;
-  const { blog } = await get_blog(id);
+  const blog = await safeGetBlog(id);
   if (!blog) notFound();
 
   const heroImage = blog.images?.[0];
