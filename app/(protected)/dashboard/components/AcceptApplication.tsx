@@ -131,11 +131,11 @@ export default function AcceptApplication({
       )}
 
       {mode == "off-site" &&
-        (isPending ? (
-          <ClipLoader />
-        ) : data?.data.length == 0 ? (
-          <AnimatedCancel message="Payment invoice not found" />
-        ) : (
+        // (isPending ? (
+        //   <ClipLoader />
+        // ) : data?.data.length == 0 ? (
+        //   <AnimatedCancel message="Payment invoice not found" />
+        // ) : (
           <div className="w-full space-y-4">
             <div className="max-h-70 overflow-y-auto space-y-3">
               {data?.data.map((datum) => (
@@ -162,7 +162,8 @@ export default function AcceptApplication({
               </button>
             </div>
           </div>
-        ))}
+        // ))
+        }
     </div>
   );
 }
