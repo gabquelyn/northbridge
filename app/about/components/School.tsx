@@ -28,9 +28,9 @@ export default function School() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
           >
-            <p className="title capitalize">
-              {" "}
-              Who we <span className="text-[#479DA5]">are</span>
+            <p className="title">
+              An Institution with a{" "}
+              <span className="text-[#479DA5]">Clear Academic Purpose</span>
             </p>
           </motion.div>
 

@@ -57,8 +57,8 @@ export default function AboutPreview() {
             transition={{ duration: 0.6, ease: "easeOut" }}
             className="title"
           >
-            A Canadian diploma <br />
-            <span className="text-[#479DA5]">for global learners.</span>
+            A Canadian Academic Foundation. <br />
+            <span className="text-[#479DA5]">A Global University Outlook.</span>
           </motion.h2>
 
           <motion.p
@@ -69,13 +69,7 @@ export default function AboutPreview() {
             transition={{ duration: 0.6, ease: "easeOut" }}
             className="text-center md:text-justify text-gray-700 leading-relaxed"
           >
-            Northbridge Collegiate delivers Ontario curriculum-based secondary
-            education pathways under license by the Ontario Ministry of
-            Education (BSID - 886341). Through approved in-class, online, and
-            blended instructional models, we support students from diverse
-            educational backgrounds with structured academic review and rigorous
-            assessment—guiding them confidently toward successful entry into
-            Canadian universities.
+            Northbridge Collegiate delivers Ontario curriculum-based secondary education through its authorized Canadian academic framework. Combining subject mastery with critical inquiry independent thought, structured assessment and individualized guidance to prepare students for the demands of higher learning. Students benefit from Canadian academic oversight, a focused learning environment and guidance towards post-secondary opportunities in Canada and internationally.
           </motion.p>
 
           <motion.div

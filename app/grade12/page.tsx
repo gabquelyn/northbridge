@@ -6,7 +6,7 @@ import StickyHero from "../components/atoms/StickyHero";
 import NorthbridgeAcademicNav from "../components/StickyNav";
 export const metadata: Metadata = {
   title:
-    "Grade 12 OSSD | Best High School in Nigeria for Canadian University Placement",
+    "Grade 12 OSSD in Lagos | Canadian University Preparation",
 
   description:
     "A Grade 12 Canadian high school program at one of Nigeria's best secondary schools for university placement, a leading Secondary School in Lagos delivering the Ontario Curriculum and OSSD pathway. Focused on academic depth and readiness for Canadian and international university admission.",
@@ -30,8 +30,9 @@ export default function Grade12() {
         image="bg-[url('/asset/girl.jpg')]"
         description={
           <p>
-            At Northbridge, Grade 12 represents the "Complete" phase of the
-            Ontario OSSD program.
+            Complete Ontario Grade 12 coursework while developing the academic
+            skills, subject preparation and university prerequisites relevant to
+            post-secondary progression.
           </p>
         }
         transparent

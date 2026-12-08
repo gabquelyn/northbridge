@@ -8,7 +8,7 @@ import StickyHero from "../components/atoms/StickyHero";
 import NorthbridgeAcademicNav from "../components/StickyNav";
 export const metadata: Metadata = {
   title:
-    "About Northbridge Collegiate |Best Secondary Schools in Lekki, Lagos, Nigeria",
+    "About Northbridge Collegiate | Canadian Academic Education & University Preparation",
   description:
     "Learn how Northbridge Collegiate became one of Lagos's leading international schools — a premium Canadian secondary institution preparing students for university success in Canada and beyond.",
   alternates: {
@@ -23,15 +23,14 @@ export default function About() {
       <StickyHero
         text={
           <>
-            Get to <br />
+            A Different Approach to
+            <br />
           </>
         }
-        typewrite="Know us more"
+        typewrite="Pre-University Education"
         description={
           <p>
-            Northbridge Collegiate is a Canadian pre-university institute
-            designed to prepare students for successful entry into and
-            performance within Canadian universities and beyond.
+            Northbridge Collegiate is a Canadian pre-university institution focused on the academic, intellectual and personal development of students during the important transition from secondary education to higher learning. Through Ontario curriculum-based education, structured academic guidance and university-oriented learning, we prepare students to approach higher education with greater independence, confidence and purpose.
           </p>
         }
         transparent
@@ -43,8 +42,8 @@ export default function About() {
         <div className="relative flex flex-col items-center justify-center min-h-100 z-10">
           <div className="max-w-200">
             <p className="title">
-              A <span className="text-[#479DA5]">Canadian University</span>{" "}
-              Preparation Model
+              The <span className="text-[#479DA5]">Northbridge </span>{" "}
+              Academic Framework
             </p>
             <p>
               Northbridge Collegiate is a Canadian educational institution

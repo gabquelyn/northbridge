@@ -15,21 +15,18 @@ export default function Explanation() {
 
   const content = [
     {
-      title: "Core OSSD Classes",
+      title: "Ontario Grade 12 Credit Courses",
       details:
         "Focused instructional hours dedicated to your Grade 12 credit completion.",
-      image: "/asset/time.png",
     },
     {
-      title: "AY12 Advantage Modules",
+      title: "Advanced Academic Enrichment",
       details: "6-8 hours per week of intensive enrichment training.",
-      image: "/asset/deadline.png",
     },
     {
-      title: "Supervised Study",
+      title: "Independent Study & Research",
       details:
         " Dedicated blocks for writing, high-level research, and project preparation.",
-      image: "/asset/book.png",
     },
   ];
 
@@ -136,8 +133,8 @@ export default function Explanation() {
       </div>
       <div className="flex flex-col items-center justify-center gap-8 text-center">
         <p className="title font-bold text-center">
-          <span className="text-[#479da5]">What</span> You will{" "}
-          <span className="text-[#479da5]">Master</span>
+          The
+          <span className="text-primary"> Academic</span> Experience
         </p>
         <div className="h-50 md:h-100 w-full  relative">
           <Image
@@ -161,11 +158,14 @@ export default function Explanation() {
           className="title font-bold capitalize text-center"
           variants={fadeUp}
         >
-          The weekly{" "}
-          <span className="text-[#479da5] capitalize">academic flow</span>
+          A Structured{" "}
+          <span className="text-[#479da5] capitalize">
+            University-Preparation
+          </span>{" "}
+          Schedule
         </motion.p>
 
-        <motion.p variants={fadeUp} className="w-90">
+        <motion.p variants={fadeUp} className="w-[90%] md:max-w-150">
           The AY12 schedule is designed to simulate the balance of a university
           workload, providing a bridge between structured high school days and
           the independence of campus life.
@@ -185,10 +185,6 @@ export default function Explanation() {
                  bg-white/70 backdrop-blur-xl border border-white/30
                  shadow-lg hover:shadow-2xl"
             >
-              <div className="mx-auto h-16 w-16 rounded-full bg-[#479DA5]/15 flex items-center justify-center">
-                <Image src={c.image} alt={c.title} height={42} width={42} />
-              </div>
-
               <p className="text-lg font-semibold text-gray-900">{c.title}</p>
 
               <p className="text-sm text-gray-700 leading-relaxed">

@@ -26,7 +26,7 @@ export default function StickyHero({
       <div
         className={clsx(
           "absolute inset-0 bg-cover bg-center bg-no-repeat",
-          image
+          image,
         )}
       />
 
@@ -77,7 +77,7 @@ export default function StickyHero({
                     whileTap={{ scale: 0.98 }}
                     className="rounded-full bg-linear-to-r from-[#479DA5] to-[#17757E] px-7 py-3 text-sm font-semibold tracking-wide shadow-lg hover:shadow-xl transition"
                   >
-                    View Pathways
+                    Explore Our Academic Programmes
                   </motion.button>
                 </Link>
               )}
@@ -90,17 +90,17 @@ export default function StickyHero({
                     transparent
                       ? "border border-white/40 bg-white/10 backdrop-blur-md"
                       : "bg-linear-to-r from-[#479DA5] to-[#17757E]",
-                    "rounded-full px-7 py-3 text-sm font-semibold tracking-wide cursor-pointer transition hover:bg-white/20"
+                    "rounded-full px-7 py-3 text-sm font-semibold tracking-wide cursor-pointer transition hover:bg-white/20",
                   )}
                 >
-                  Speak to an Advisor
+                  Arrange a Parent Consultation
                 </motion.div>
               </Link>
             </div>
 
             {/* Trust Signal */}
             <div className="mt-6 text-xs tracking-widest text-white/60 uppercase">
-             Preparation for what comes next
+              Preparation for what comes next
             </div>
           </motion.div>
         </div>

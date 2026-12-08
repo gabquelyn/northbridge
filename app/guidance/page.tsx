@@ -7,7 +7,8 @@ import Structure from "./components/Structure";
 import CareerEducationSection from "./components/CareerEducation";
 import { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Academic Guidance & Pathway Planning | Northbridge Collegiate, Lagos, Nigeria",
+  title:
+    "Academic Guidance & University Planning | Northbridge Collegiate",
   description:
     "Northbridge provides academic guidance and pathway planning to ensure students are prepared for Canadian senior secondary education.",
 
@@ -23,26 +24,26 @@ export default function Guidance() {
         image="bg-[url('/asset/c.jpg')] scale-x-[-1]"
         text={
           <>
-            Building Confident, <br/> Self-Aware
+            Academic Guidance. Individual Progress.
             <br />
           </>
         }
-        typewrite="Learners"
+        typewrite="Greater Independence."
         transparent
         description={
           <p>
-            Academic success is not accidental. At Northbridge Collegiate, our
-            Guidance Centre helps students understand how they learn, build
-            strong academic habits, and develop the confidence to advocate for
-            themselves—preparing them for independent success in school and
-            beyond
+            Academic progress requires structure, consistency and an
+            understanding of how each student learns. Our guidance approach
+            supports students in setting academic goals, managing their
+            workload, responding to feedback and taking greater responsibility
+            for their progress.
           </p>
         }
       />
-      <Learners/>
-      <Structure/>
-      <CareerEducationSection/>
-      <Footer/>
+      <Learners />
+      <Structure />
+      <CareerEducationSection />
+      <Footer />
     </div>
   );
 }

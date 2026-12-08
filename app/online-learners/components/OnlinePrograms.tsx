@@ -31,10 +31,12 @@ export default function OnlineProgramsSummary() {
           </h2>
 
           <p className="mt-4 text-gray-700 leading-relaxed max-w-3xl mx-auto md:mx-0">
-            You may already be done with secondary school — this is about
-            positioning, readiness, and next steps. Northbridge Collegiate provides structured preparation,
-            academic upgrading, and university readiness — without necessarily
-            returning to a traditional classroom environment.
+            The Direct Entry Pathway (DEP) is a 24 week program for students who
+            have completed WAEC, SSCE, GCSE or equivalent secondary
+            qualifications. It provides structured guidance as students explore
+            suitable post-secondary options, understand programme requirements
+            and prepare their applications. Admission decisions remain with the
+            receiving institutions and depend on their individual requirements.
           </p>
         </motion.div>
 

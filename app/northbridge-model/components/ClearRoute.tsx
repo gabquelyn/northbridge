@@ -25,7 +25,7 @@ export default function ClearRoute() {
         <div className="text-left flex flex-col items-center md:items-start gap-5">
           <p className="text-[#479DA5] font-bold ">ALIGN (CAAP)</p>
           <p className="text-center md:text-left">
-            The Canadian Academic Advancement Program (CAAP) is Northbridge
+            The Canadian Academic Alignment Program (CAAP) is Northbridge
             Collegiate's signature pre-university pathway for students preparing
             to study in Canada. Here, we bridge system gaps and build the
             required academic expectations of Canadian universities.

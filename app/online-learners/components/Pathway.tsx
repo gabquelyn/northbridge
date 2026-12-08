@@ -45,7 +45,7 @@ export default function DistinctPathwayBg() {
           The Direct Entry Program (DEP) provides eligible students with
           opportunities to engage in university-level learning through select
           partnerships with Canadian post-secondary institutions. Designed to
-          complement the Canadian Academic Advancement Program (CAAP), DEP
+          complement the Canadian Academic Alignment Program (CAAP), DEP
           allows students to experience Canadian higher education expectations,
           explore academic interests, and strengthen their readiness for future
           university studies.

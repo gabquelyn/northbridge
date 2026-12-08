@@ -23,102 +23,43 @@ export default function FounderMessage() {
           <div className="">
             {/* Message */}
             <div className="text-gray-700 leading-relaxed space-y-5">
-              <p>
-                At Northbridge Collegiate, our name was chosen with intention.
-                It reflects not just who we are, but what we are here to do.
-              </p>
-
-              <p>
-                North In a global context, “the North” often refers to North
-                America—and more specifically, Canada. Canadians proudly say,
-                <span className="font-bold italic">“the North.”</span>
-              </p>
-              <p>
-                It represents more than geography. It signals quality,
-                structure, opportunity, and a globally respected standard of
-                education. Canada's education system is known worldwide for its
-                <span className="font-bold">
-                  {" "}
-                  rigour, consistency, emphasis on critical thinking, and strong
-                  preparation for university.
-                </span>
-              </p>
-              <p>
-                When we chose “North,” we were not simply referencing a place.
-                We were anchoring ourselves in a standard—one that prepares
-                students not just to be admitted, but to thrive in a global
-                academic environment.
-                <span className="font-bold">
-                  {" "}
-                  At Northbridge, we bring that standard closer to home.
-                </span>
-              </p>
+              <div>
+                Northbridge was established around a simple idea: the final
+                years of secondary education should do more than prepare
+                students for examinations. They should prepare them for the
+                academic and personal demands of university and the
+                opportunities that follow.
+              </div>
 
               <div>
-                <p className="font-bold">Bridge</p>
-                <p>
-                  For many families, the journey from Nigeria to Canada is not
-                  straightforward. The differences in academic expectations,
-                  learning style, and structure are significant—and often
-                  underestimated.
-                </p>
+                North reflects our Canadian academic foundation. Bridge
+                represents the transition between secondary education and higher
+                learning. Collegiate reflects the environment we seek to create:
+                one defined by higher expectations, independence, intellectual
+                curiosity and purposeful preparation.
               </div>
-              <p className="italic">
-                Northbridge was created to bridge that gap.
-              </p>
-              <p>
-                Through our Ontario-aligned programming, we provide a clear and
-                credible academic pathway—one that connects where students are
-                today to where they aspire to be. What once required early
-                relocation can now begin with structure, guidance, and purpose
-                right here in Nigeria.
-              </p>
-
-              <div>
-                <p className="font-bold">Collegiate</p>
-                <p>
-                  We are not a traditional school—and intentionally so. We focus
-                  on the senior years because they are decisive.
-                </p>
-              </div>
-              <p>“Collegiate” reflects the environment we are building:</p>
 
               <p>
-                Higher academic expectations
-                <br />
-                Greater independence
-                <br />
-                A clear trajectory toward university
-                <br />
+                In simple terms, <strong>our mission</strong> is clear:
               </p>
 
               <p>
-                It represents both the standard we uphold and the level we
-                expect our students to rise to.
+                To develop academically accomplished, intellectually curious and
+                self-directed young people, equipped with sound judgment to
+                navigate the defining transition into higher learning and
+                independent adulthood, where decisions carry lasting
+                consequences.
               </p>
-
-              <div>
-                <p className="font-bold">Putting It All Together</p>
-                <p>
-                  Northbridge Collegiate represents a simple but powerful idea:
-                </p>
-              </div>
-              <p>
-                A Canadian standard
-                <br /> Delivered through a purposeful pathway
-                <br />
-                Within a focused, university-preparatory environment
-              </p>
-
-              <p>In simple terms, our mission is clear:</p>
 
               <p>
-                We do not simply prepare students to gain admission.
-                <br />
-                We prepare them to succeed once they arrive.
+                And <strong>our vision</strong>:
+              </p>
+              <p>
+                To develop minds with personal agency and the capacity to live
+                purposefully beyond academics.
               </p>
 
-              <p>That is the commitment that defines Northbridge.</p>
+              <p>This is the commitment that defines Northbridge.</p>
               <p>We look forward to supporting your student.</p>
             </div>
 

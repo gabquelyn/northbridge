@@ -22,16 +22,18 @@ export default function SelectingPrograms() {
       <StickyHero
         text={
           <>
-            Which Program
+            Find the Right
             <br />
           </>
         }
-        typewrite="Is Right for You?"
+        typewrite="Academic Pathway"
         transparent
         description={
           <p>
-            We have five major pathways you can select from. Carefully look at
-            the benefits and purpose of each program.
+            Northbridge offers distinct academic pathways for students at
+            different stages of their educational journey. Our admissions team
+            can help assess prior qualifications and identify the most
+            appropriate programme.
           </p>
         }
         image="bg-[url('/asset/guiding.jpg')] scale-x-[-1]"

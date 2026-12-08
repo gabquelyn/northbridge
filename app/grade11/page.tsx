@@ -10,7 +10,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Grade 11 Ontario Curriculum | Canadian High School in Lagos for High-Performing Students",
+    "Grade 11 OSSD in Lagos | Northbridge Collegiate",
 
   description:
     "A Grade 11 Canadian high school program in Lagos is an alternative to IGCSE for ambitious and high-performing students, building the academic foundations, critical thinking, and readiness needed for Grade 12 and university study in Canada.",
@@ -34,9 +34,9 @@ export default function Grade11Page() {
         typewrite="Building the Foundation."
         description={
           <p>
-            The Grade 11 program offers students access to a structured
-            selection of Ontario Secondary School Diploma (OSSD) courses
-            delivered through in-class instruction.
+            Begin the Ontario academic pathway with a structured programme
+            designed to build subject knowledge, academic discipline and
+            readiness for senior secondary studies.
           </p>
         }
         image="bg-[url('/asset/meeting.jpg')] scale-x-[-1]"

@@ -9,7 +9,7 @@ import StickyHero from "../components/atoms/StickyHero";
 
 export const metadata: Metadata = {
   title:
-    "CAAP Program | Canadian Education Foundation Pathway & Alternative to WAEC for Nigerian Students",
+    "Canadian Academic Alignment Program | Post-WAEC Pathway",
   description:
     "The CAAP program provides an academic foundational entry pathway for students transitioning from non-Ontario systems — a leading alternative to WAEC for students pursuing Canadian university routes from Lagos.",
 
@@ -25,17 +25,14 @@ export default function CAAP() {
       <StickyHero
         text={
           <>
-            Align. Advance.
+            Align Your Academic Foundation. 
             <br />
           </>
         }
-        typewrite="Complete."
+        typewrite="Advance with Purpose."
         description={
           <p>
-            The Canadian Academic Advancement Program (CAAP) is Northbridge
-            Collegiate&apos;s signature pre-university pathway for students preparing
-            to study in Canada. Here, we bridge system gaps and build the
-            required academic expectations of Canadian universities
+           The Canadian Academic Alignment Program is designed for students who are preparing to transition into Canadian post-secondary education. 
           </p>
         }
         image="bg-[url('/asset/toronto.jpg')]"

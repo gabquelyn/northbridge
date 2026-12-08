@@ -46,12 +46,13 @@ export default function ModelPreview() {
           >
             The Northbridge
             <br />
-            <span className="text-[#479DA5]">Academic Prep Model.</span>
+            <span className="text-[#479DA5]">Academic Experience</span>
           </motion.p>
 
           <p className="text-center md:text-left">
-            A cross-border academic model designed for students transitioning into Canadian
-            education.
+            A structured academic experience combining the Ontario curriculum,
+            university-oriented learning and purposeful preparation for life
+            beyond secondary school.
           </p>
           <div>
             <Link href="/northbridge-model">
@@ -75,46 +76,51 @@ export default function ModelPreview() {
         >
           <motion.div
             variants={cardVariants}
-            className="rounded-3xl bg-[#479DA5] flex items-center justify-between p-7 h-35"
+            className="rounded-3xl bg-[#479DA5] flex items-center justify-between p-7 h-45"
             whileHover={{ scale: 1.03 }}
           >
-            <p className="text-2xl text-white">
-              How We Are
-              <br /> Different
+            <p className="text-white">
+              <span className="font-bold">An Academic Environment</span>{" "}
+              Designed for Learning with Purpose for a World Beyond Borders.
             </p>
-            <Image src="/asset/cap.png" alt="" height={50} width={50} />
+            {/* <Image src="/asset/cap.png" alt="" height={50} width={50} /> */}
           </motion.div>
 
           <motion.div
             variants={cardVariants}
-            className="rounded-3xl bg-[#479DA533] flex items-center justify-between p-7 h-35"
+            className="rounded-3xl bg-[#479DA533] flex items-center justify-between p-7 h-45"
             whileHover={{ scale: 1.02 }}
           >
             <p>
-              <span className="font-bold">Academic oversight</span> is
-              coordinated through Northbridge's Canada-based headquarters
+              <span className="font-bold">
+                Canadian academic leadership and oversight
+              </span>{" "}
+              guide curriculum delivery, assessment and academic standards.
             </p>
           </motion.div>
 
           <motion.div
             variants={cardVariants}
-            className="rounded-3xl bg-[#479DA533] flex items-center justify-between p-7 h-35"
+            className="rounded-3xl bg-[#479DA533] flex items-center justify-between p-7 h-45"
             whileHover={{ scale: 1.02 }}
           >
             <p>
               <span className="font-bold">Ontario curriculum</span> delivered
-              through approved in-person, online, and blended models
+              through structured classroom learning and also available online.
             </p>
           </motion.div>
 
           <motion.div
             variants={cardVariants}
-            className="rounded-3xl bg-[#479DA533] flex items-center justify-between p-7 h-35"
+            className="rounded-3xl bg-[#479DA5] text-white flex items-center justify-between p-7 h-45"
             whileHover={{ scale: 1.02 }}
           >
             <p>
-              Structured instruction toward a{" "}
-              <span className="font-bold">globally recognized diploma.</span>
+              Rigorous instruction,{" "}
+              <span className="font-bold">
+                continuous assessment and academic guidance
+              </span>{" "}
+              throughout the Ontario Secondary School Diploma pathway.
             </p>
           </motion.div>
         </motion.div>

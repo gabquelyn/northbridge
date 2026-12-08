@@ -11,7 +11,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Direct Entry Pathway | Post WAEC pathway to Canada & Canadian University Preparation",
+    "Direct Entry Pathway | University Transition Guidance",
 
   description:
     "A structured pre university academic pathway to Canada for post WAEC students transitioning to the Canadian system, focused on academic alignment, readiness, and confidence — one of Lagos's most direct alternatives to A Levels, WAEC and JAMB.",

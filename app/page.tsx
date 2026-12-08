@@ -9,10 +9,10 @@ import StickyHero from "./components/atoms/StickyHero";
 
 export const metadata = {
   title:
-    "Northbridge Collegiate | Canadian Pre-University High School in Lagos, Nigeria",
+    "Northbridge Collegiate | Premium Pre-University Education in Lagos",
 
   description:
-    "Northbridge Collegiate is a Canadian secondary school in Lagos, Nigeria preparing students aged 15-19 for Grades 11-12, OSSD, and university success through academic alignment.",
+    "Discover Northbridge Collegiate, a Canadian pre-university institution offering Ontario curriculum-based Grade 11 and Grade 12 education, academic guidance and university preparation in Lagos and online",
 
   alternates: {
     canonical: "https://northbridgec.ca/",
@@ -26,20 +26,21 @@ export default function Home() {
       <StickyHero
         text={
           <>
-            Prepare for Canada's
+            Preparation for
             <br />
           </>
         }
         image="bg-[url('/asset/girll.jpg')] scale-x-[-1]"
-        typewrite="Leading Universities "
+        typewrite="What comes next"
         transparent
         programs
         description={
           <p>
-            Northbridge Collegiate is a Canadian pre-university institute
-            delivering Ontario curriculum-based academic pathways that bridge
-            the transition from secondary school to university, preparing
-            students for success across borders.
+            A pre-university education designed to develop academic maturity,
+            intellectual independence and personal agency, with a distinctive
+            focus on preparing young people during one of the most defining
+            stages of their lives: the transition from secondary education to
+            independent adulthood and higher learning
           </p>
         }
       />

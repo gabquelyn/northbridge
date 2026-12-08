@@ -5,38 +5,38 @@ import { motion } from "motion/react";
 
 const content = [
   {
-    title: "An Authorized Canadian School",
+    title: "Canadian Academic Framework",
     text: `
-We operate under our own licence within the Ontario framework. No third-party delivery.`,
+Ontario curriculum, Canadian academic oversight and structured assessment`,
     highlight: false,
   },
   {
-    title: "Built From Canada",
+    title: "University-Oriented Learning",
     text: `
-With a Canadian headquarters, our programs reflect what Canadian universities actually expect — academically, structurally, and in practice.`,
+Academic writing, research, independent study, critical thinking and subject mastery.`,
     highlight: true,
   },
   {
-    title: "Academic Integrity You Can Trust",
+    title: "Individual Academic Guidance",
     text: `
-All credit courses are assessed in accordance with Ontario curriculum expectations and Ministry policy and are formally documented through Ministry-compliant records, including the Ontario Student Record (OSR).`,
+Student progress monitoring, academic advising, pathway planning and university preparation.`,
     highlight: false,
   },
   {
-    title: "Canadian Academic Residency Opportunity",
-    text: `Students may have the opportunity to participate in a supervised academic residency at our Canadian headquarters, designed to deepen academic engagement and provide direct exposure to the Canadian learning environment.`,
+    title: " Broader Intellectual Development",
+    text: `Leadership, responsibility, communication, informed decision-making and personal growth.`,
     highlight: true,
   },
-  {
-    title: "Guided, Informed Transition",
-    text: `Families have access to licensed Canadian immigration guidance to support informed, compliant planning, for study permit application.`,
-    highlight: true,
-  },
-  {
-    title: "A Clear Path Forward",
-    text: `If the goal is Canada, the preparation should be Canadian`,
-    highlight: true,
-  },
+  // {
+  //   title: "Guidance for the Next Stage",
+  //   text: `Families have access to licensed Canadian immigration guidance to support informed, compliant planning, for study permit application.`,
+  //   highlight: true,
+  // },
+  // {
+  //   title: "A Clear Path Forward",
+  //   text: `If the goal is Canada, the preparation should be Canadian`,
+  //   highlight: true,
+  // },
 ];
 
 export default function Vision() {
@@ -51,7 +51,7 @@ export default function Vision() {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <p className="text-[#F9CA52] font-medium title">
-            What Makes Northbridge Collegiate Different?
+            The Northbridge Difference
           </p>
         </motion.div>
 
@@ -89,7 +89,9 @@ export default function Vision() {
               }}
               className="flex flex-col gap-2"
             >
-              <p className={`${item.highlight ? "text-[#F9CA52]" : ""} font-semibold`}>
+              <p
+                className={`${item.highlight ? "text-[#F9CA52]" : ""} font-semibold`}
+              >
                 {item.title}:
               </p>
               <p className={item.highlight ? "text-[#F9CA52]" : ""}>

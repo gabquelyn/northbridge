@@ -11,7 +11,7 @@ import StickyHero from "../components/atoms/StickyHero";
 
 export const metadata: Metadata = {
   title:
-    "AY12 Program | Canadian University Preparation Year in Lagos, Nigeria",
+    "Grade 12 University Preparation Programme | AY12",
 
   description:
     "The AY12 is an enrichment program designed for Grade 12 students preparing for success in Canadian universities by placing strong emphasis on system awareness, academic strengthening and personal formation.",
@@ -49,16 +49,19 @@ export default function AY12() {
         image="bg-[url('/asset/graduate.jpg')]"
         text={
           <>
-            Same Diploma. <br />
+            Beyond the Diploma.
+            <br />
           </>
         }
-        typewrite="Stronger Preparation."
+        typewrite="Prepared for University"
         transparent
         description={
           <p>
-            The Grade 12 Advantage Year (AY12) is our flagship academic
-            experience. It is designed for the ambitious student who recognizes
-            that getting into a Canadian university is only half the battle
+            AY12 is designed for students who understand that university
+            readiness extends beyond meeting admission requirements. It provides
+            additional academic enrichment and structured preparation alongside
+            Grade 12, helping students develop the discipline, independence and
+            intellectual confidence required for university-level study.
           </p>
         }
       />

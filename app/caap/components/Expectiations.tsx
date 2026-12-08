@@ -70,6 +70,13 @@ export default function CAAPReadinessFramework() {
             readiness and strengthens skills needed for success in Canadian
             education.
           </p>
+          <p className="text-gray-600">
+            Through structured academic preparation, students develop
+            familiarity with Canadian academic expectations, independent
+            learning, research, writing and assessment. CAAP is a non-credit
+            academic transition programme. It does not award the OSSD or Ontario
+            secondary school credits.
+          </p>
         </div>
 
         {/* Cards with animation */}

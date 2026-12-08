@@ -12,32 +12,32 @@ export default function Program() {
   const cards = [
     {
       title: "Canadian Academic Alignment Program (CAAP)",
-      desc: "Don't repeat a year—align it. CAAP recognizes your prior learning to fast-track your success in Canadian education.",
+      desc: "A Structured Transition into Canadian Education. Supports students who are preparing for further education within the Canadian academic framework.",
       image: "/asset/grop.jpg",
       cta: "/caap",
     },
     {
       title: "Grade 11",
-      desc: "Ideal for students prepared to begin Ontario curriculum-based secondary studies following Grade 10-level education",
+      desc: "Begin the Ontario academic pathway with a structured programme designed to build subject knowledge, academic discipline and readiness for senior secondary studies.",
       image: "/asset/flowergirl.jpg",
       cta: "/grade11",
     },
     {
       title: "Grade 12",
-      desc: "30+ Grade 12 Courses Choose from a wide variety of Ontario-standard curriculum options tailored to your interests.",
+      desc: "Complete Ontario Grade 12 coursework while developing the academic skills and university prerequisites needed for post-secondary progression",
 
       image: "/asset/afro.jpg",
       cta: "/grade12",
     },
     {
       title: "Grade 12 Advantage Year (AY12)",
-      desc: "Designed for students seeking maximum preparation for competitive universities, our program runs concurrently with Grade 12.",
+      desc: "Go beyond credit completion through advanced academic writing, research, independent learning and structured university-oriented enrichment.",
       image: "/asset/boy.jpg",
       cta: "/ay12",
     },
     {
       title: "Direct Entry Pathway",
-      desc: "Designed for those who have completed secondary school and are preparing for university, repositioning academically, or planning their next step more deliberately.",
+      desc: "A guided university transition pathway for eligible students who have completed secondary education and are preparing for their next academic step.",
       image: "/asset/company.jpeg",
       cta: "/online-learners",
     },
@@ -45,16 +45,18 @@ export default function Program() {
 
   return (
     <div className="py-20 flex flex-col items-center justify-center overflow-hidden">
-      <p className="title">
-        The Ontario Secondary
-        <br />
-        School Diploma - <span className="text-[#479DA5]">OSSD</span>
+      <p className="title text-center">
+        A Canadian Secondary School Qualification.
+        <br />A Foundation for Any{" "}
+        <span className="text-[#479DA5]">University Across the Globe.</span>
       </p>
 
-      <p className="md:max-w-150 max-w-[90%] text-center">
-        The OSSD is more than a diploma—it is a globally respected credential
-        that opens doors to top universities worldwide, giving students the
-        confidence and preparation to thrive anywhere.
+      <p className="md:max-w-200 max-w-[90%] text-center my-2">
+        The Ontario Secondary School Diploma is a Canadian secondary school
+        qualification considered by universities and post-secondary institutions
+        in Canada and internationally. At Northbridge, students pursue the OSSD
+        while developing subject knowledge, academic discipline and independent
+        learning skills relevant to their next stage of education.
       </p>
 
       {/* Cards */}
@@ -77,7 +79,7 @@ export default function Program() {
 
           return (
             <ProgramCard
-            key={card.title}
+              key={card.title}
               onMouseEnter={() => setHoveredCard(i)}
               onMouseLeave={() => setHoveredCard(null)}
               onClick={() => setActiveCard(activeCard === i ? null : i)}
@@ -90,17 +92,19 @@ export default function Program() {
 
       <div className="flex flex-col gap-3 items-center text-center mt-30">
         <p className="title">
-          One Clear Route to <br />
-          <span className="text-[#479DA5]">Canadian University</span> Readiness
+          The Next Stage of Your Education Deserves <br />
+          <span className="text-[#479DA5]">Careful Preparation.</span>
         </p>
         <p className="max-w-80 md:max-w-150">
-          Delivering Canadian-aligned secondary programming with ongoing
-          academic guidance—supporting students with clarity and confidence
-          toward Canadian university readiness.
+          Discover an academic environment designed to challenge, guide and
+          prepare students for the opportunities and responsibilities of higher
+          learning.
         </p>
         <div className="mb-3">
-          <Link href = "/right-program">
-            <motion.button>View Program Options</motion.button>
+          <Link href="/right-program">
+            <motion.button className="cursor-pointer underline">
+              Explore Northbridge Collegiate
+            </motion.button>
           </Link>
         </div>
         <div className="bg-gray-50">
