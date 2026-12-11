@@ -100,7 +100,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="flex gap-2 items-center">
-                  <div>
+                  <div className="flex-1">
                     <Image
                       src="/asset/nigeria.png"
                       height={20}
@@ -115,7 +115,7 @@ export default function Footer() {
                   </p>
                 </div>
                 <div className="flex gap-2 items-center">
-                  <div>
+                  <div className="flex-1">
                     <Image
                       src="/asset/flag.png"
                       height={25}
