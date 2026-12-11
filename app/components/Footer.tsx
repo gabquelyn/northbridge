@@ -99,7 +99,7 @@ export default function Footer() {
                 <MdLocationPin className="text-[#17757E]" />
               </div>
               <div>
-                <div className="flex gap-2 items-center">
+                <div className="flex gap-2 items-start">
                   <div className="shrink-0">
                     <Image
                       src="/asset/nigeria.png"
@@ -114,7 +114,7 @@ export default function Footer() {
                     Lagos, Nigeria.
                   </p>
                 </div>
-                <div className="flex gap-2 items-center mt-2">
+                <div className="flex gap-2 items-start mt-2">
                   <div className="shrink-0">
                     <Image
                       src="/asset/flag.png"
