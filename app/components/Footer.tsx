@@ -100,7 +100,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="flex gap-2 items-center">
-                  <div className="flex-1">
+                  <div className="shrink-0">
                     <Image
                       src="/asset/nigeria.png"
                       height={20}
@@ -114,8 +114,8 @@ export default function Footer() {
                     Lagos, Nigeria.
                   </p>
                 </div>
-                <div className="flex gap-2 items-center">
-                  <div className="flex-1">
+                <div className="flex gap-2 items-center mt-2">
+                  <div className="shrink-0">
                     <Image
                       src="/asset/flag.png"
                       height={25}
