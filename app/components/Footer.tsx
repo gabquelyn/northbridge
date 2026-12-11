@@ -85,7 +85,7 @@ export default function Footer() {
               </div>
             </Link>
             <Link href="tel:+2347047002406">
-              <div className="flex gap-3 items-center">
+              <div className="flex gap-3 items-start">
                 <LuPhone className="text-[#17757E]" />
                 <div>
                   <p>+234-706-869-2584</p>
@@ -94,7 +94,7 @@ export default function Footer() {
                 </div>
               </div>
             </Link>
-            <div className="flex items-center gap-3 justify-center">
+            <div className="flex items-start gap-3 justify-center">
               <div>
                 <MdLocationPin className="text-[#17757E]" />
               </div>
