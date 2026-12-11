@@ -100,7 +100,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="flex gap-2 items-start">
-                  <div className="shrink-0">
+                  <div className="shrink-0 mt-1">
                     <Image
                       src="/asset/nigeria.png"
                       height={20}
